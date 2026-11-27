@@ -392,6 +392,43 @@
             color: var(--palette-bg-primary-core);
         }
 
+        /* Honors & Awards (compact list, matches News) */
+        .awards-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .award-item {
+            display: flex;
+            gap: 16px;
+            font-size: 14px;
+            padding: 12px;
+            border-radius: var(--radius-btn);
+            background: var(--palette-bg-light);
+            transition: background 0.2s;
+        }
+        .award-item:hover {
+            background: #fdfdfd;
+            box-shadow: var(--shadow-card);
+        }
+        .award-date {
+            font-weight: 600;
+            color: var(--palette-bg-primary-core);
+            flex-shrink: 0;
+            width: 62px;
+        }
+        .award-title {
+            color: var(--palette-text-primary);
+            font-weight: 600;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        .award-level {
+            color: var(--palette-text-secondary);
+            font-size: 13px;
+            margin-top: 2px;
+        }
+
         .footer {
             text-align: center;
             padding: 40px;
@@ -600,6 +637,41 @@
                                     <a href="https://github.com/sysu19351118/MIBF-Net"><i class="fab fa-github"></i> Code</a>
                                 </div>
                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Honors & Awards -->
+            <div class="card">
+                <h2>Honors &amp; Awards</h2>
+                <div class="awards-list">
+                    <div class="award-item">
+                        <span class="award-date">2025.10</span>
+                        <div class="award-content">
+                            <p class="award-title">China Undergraduate Mathematical Contest in Modeling (CUMCM)</p>
+                            <p class="award-level">Provincial Third Prize · Top 25% of teams</p>
+                        </div>
+                    </div>
+                    <div class="award-item">
+                        <span class="award-date">2025.01</span>
+                        <div class="award-content">
+                            <p class="award-title">Asia and Pacific Mathematical Contest in Modeling (APMCM)</p>
+                            <p class="award-level">First Prize · National level, top 5% of teams</p>
+                        </div>
+                    </div>
+                    <div class="award-item">
+                        <span class="award-date">2024.10</span>
+                        <div class="award-content">
+                            <p class="award-title">Third-Class Scholarship for Outstanding Students, Sun Yat-sen University</p>
+                            <p class="award-level">University level · Top 20%</p>
+                        </div>
+                    </div>
+                    <div class="award-item">
+                        <span class="award-date">2024.10</span>
+                        <div class="award-content">
+                            <p class="award-title">Outstanding Communist Youth League Member, Sun Yat-sen University</p>
+                            <p class="award-level">University level</p>
                         </div>
                     </div>
                 </div>
